@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepali-devkit"
+version = "0.1.0"
+description = "Dependency-light utilities for Nepali-language software"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "ZERO AI Lab" }
+]
+keywords = [
+    "nepali",
+    "unicode",
+    "localization",
+    "developer-tools",
+    "nepali-language"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
