@@ -81,6 +81,8 @@ Run:
 
 Calendar and locale-sensitive features will require documented conventions, reliable reference data and tests.
 
+Implementation details and Unicode caveats: [docs/architecture.md](docs/architecture.md).
+
 ## Contributing
 
 Contributions from developers, researchers and Nepali language communities are welcome.
